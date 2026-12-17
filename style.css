@@ -314,3 +314,14 @@ h1 text:last-of-type{letter-spacing:.025em}
  #about #more,#about>a{display:inline-flex;align-items:center;min-height:32px}
  #about .skills{margin-bottom:.25em}
 }
+
+/* Static outlines with overlapping strokes merged. */
+@font-face{font-family:Lofty;src:url(lofty.woff2);font-weight:800;font-stretch:75%}
+h1 text:last-of-type{font-family:Lofty,Bricolage,sans-serif}
+
+/* Match the first frame while the scene scripts load. */
+body{--shift:0px;--bars:0}
+.bars,.slate,#build,#apart,#work,#about,#contact{visibility:hidden}
+.callout{opacity:0}
+.loading::before,.loading::after{content:"";position:fixed;inset:0;z-index:20;background:#0e1411}
+.loading::after{margin:auto;width:9px;height:9px;background:#df4230;box-shadow:-13px -13px #eaece5,0 -13px #eaece5,13px -13px #eaece5,-13px 0 #eaece5,13px 0 #eaece5,-13px 13px #eaece5,0 13px #eaece5,13px 13px #eaece5}

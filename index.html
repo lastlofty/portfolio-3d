@@ -3,7 +3,17 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LASTLOFTY — Богдан Охотников · Fullstack-разработчик</title>
 <meta name="description" content="Портфолио Богдана Охотникова, fullstack-разработчика из Казани. Веб-сервисы, ИИ-агенты, Telegram-боты и командные проекты.">
-<link rel="stylesheet" href="style.css">
+<style>html{background:#eaece5}html.loading{background:#0e1411}</style>
+<script>
+const pageRoot=document.documentElement
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ pageRoot.classList.add('loading')
+ setTimeout(()=>pageRoot.classList.remove('loading'),4000)
+}
+</script>
+<link rel="preload" href="lofty.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
 </head><body>
 <header><a class="logo" href="#top" aria-label="В начало"></a>
 <div class="credit">Богдан Охотников <b>·</b> <a href="https://github.com/lastlofty">GitHub ↗</a></div>
@@ -65,4 +75,4 @@
 <p>Инструменты<span>WordPress · WooCommerce · Git · Docker</span></p></div></dialog>
 <dialog id="detail" aria-labelledby="name"><button id="close" aria-label="Закрыть">×</button><article></article></dialog>
 <script src="projects.js"></script><script src="main.js"></script>
-<script src="three.js"></script><script src="model.js"></script><script src="texture.js"></script><script src="scene.js"></script></body></html>
+<script src="three.js"></script><script src="model.js"></script><script src="texture.js"></script><script src="scene.js?v=2"></script></body></html>
